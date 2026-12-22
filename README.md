@@ -42,10 +42,10 @@ I'm a final-year **B.Tech Computer Science and Engineering** student from Prayag
 
 | Project | Description | Link |
 |---|---|---|
+| **Sales Performance Dashboard (2025)** | Power BI dashboard with DAX measures, Power Query cleaning, star-schema model, slicers, Top-N ranking and drill-through | [Repo](https://github.com/harishtiwari2005-sudo/Sales-Performance-Dashboard-) &middot; [Live Demo](https://harishtiwari2005-sudo.github.io/Sales-Performance-Dashboard-/) |
 | **Work-Flow Station** | Interactive IBM Cloud internship web app: learning journal, Cloudant document explorer, Watson Voice Lab & built-in self-checks | [Repo](https://github.com/harishtiwari2005-sudo/work-flow-station) &middot; [Live Demo](https://harishtiwari2005-sudo.github.io/work-flow-station/) |
 | **Personal Resume Website** | Responsive resume site with projects, skills, education and downloadable PDF resume | [Repo](https://github.com/harishtiwari2005-sudo/Harishtiwari) &middot; [Live Site](https://harishtiwari2005-sudo.github.io/Harishtiwari/) |
 | **IBM Cloud Learning Journal** | Day-by-day IBM Cloud internship notes: Watson STT/TTS REST APIs and Cloudant database (`harish_2004`) | [Repo](https://github.com/harishtiwari2005-sudo/harish-cloud-computing) |
-| **Sales Performance Dashboard (2025)** | Power BI dashboard with DAX measures, star-schema model, slicers and drill-through | Detailed in resume website |
 | **Employee Attrition Analysis (2025)** | SQL + Python (Pandas/NumPy/Matplotlib) HR data analysis | Detailed in resume website |
 | **Retail Inventory Report Automation (2024)** | VBA macro automation for import, deduplication and low-stock flags | Detailed in resume website |
 
