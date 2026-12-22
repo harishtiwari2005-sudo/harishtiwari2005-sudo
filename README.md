@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # 👋 Hi, I'm Harish Tiwari
 
@@ -17,7 +17,7 @@
 
 ## 🧭 About Me
 
-I'm a final-year **B.Tech Computer Science and Engineering** student from Prayagraj, Uttar Pradesh, India, focused on **Data Analytics** and hand-on **IBM Cloud** practice.
+I'm a final-year **B.Tech Computer Science and Engineering** student from Prayagraj, Uttar Pradesh, India, focused on **Data Analytics** and hands-on **IBM Cloud** practice.
 
 - Turning raw datasets into clean, queryable models and interactive dashboards
 - Automating repetitive reporting workflows with Advanced Excel and VBA
