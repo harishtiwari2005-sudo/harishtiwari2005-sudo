@@ -1,16 +1,76 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**harishtiwari2005-sudo/harishtiwari2005-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Harish Tiwari
 
-Here are some ideas to get you started:
+**B.Tech Computer Science & Engineering** | **IBM Cloud Intern** | **Aspiring Data Analyst**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![IBM Cloud](https://img.shields.io/badge/IBM%20Cloud-Watson%20%7C%20Cloudant-0f62fe?style=flat-square)
+![Data Analytics](https://img.shields.io/badge/Data%20Analytics-Power%20BI%20%7C%20SQL%20%7C%20Python-00a88f?style=flat-square)
+![Excel](https://img.shields.io/badge/Advanced%20Excel-DAX%20%7C%20Power%20Query%20%7C%20VBA-217346?style=flat-square)
+![Git & GitHub](https://img.shields.io/badge/Git%20%26%20GitHub-181717?style=flat-square)
+
+[My Resume Website](https://harishtiwari2005-sudo.github.io/Harishtiwari/) &middot; [Work-Flow Station (Live App)](https://harishtiwari2005-sudo.github.io/work-flow-station/) &middot; [Email Me](mailto:harishtiwari2005@gmail.com)
+
+</div>
+
+---
+
+## 🧭 About Me
+
+I'm a final-year **B.Tech Computer Science and Engineering** student from Prayagraj, Uttar Pradesh, India, focused on **Data Analytics** and hand-on **IBM Cloud** practice.
+
+- Turning raw datasets into clean, queryable models and interactive dashboards
+- Automating repetitive reporting workflows with Advanced Excel and VBA
+- Exploring IBM Cloud services: **Watson Speech to Text**, **Watson Text to Speech**, and **Cloudant NoSQL**
+- Currently seeking an entry-level **Data Analyst** role
+
+---
+
+## 🛠️ Technical Skills
+
+| Area | Tools & Technologies |
+|---|---|
+| **Analytics & BI** | Advanced Excel, Power BI, DAX, Power Query, Pivot Tables |
+| **Databases** | SQL, MySQL, IBM Cloudant (NoSQL) |
+| **Programming** | Python (Pandas, NumPy, Matplotlib), VBA |
+| **Cloud** | IBM Cloud, Watson AI (Speech to Text / Text to Speech), Cloudant |
+| **Tools** | Git, GitHub, GitHub Pages, REST APIs, cURL |
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Link |
+|---|---|---|
+| **Work-Flow Station** | Interactive IBM Cloud internship web app: learning journal, Cloudant document explorer, Watson Voice Lab & built-in self-checks | [Repo](https://github.com/harishtiwari2005-sudo/work-flow-station) &middot; [Live Demo](https://harishtiwari2005-sudo.github.io/work-flow-station/) |
+| **Personal Resume Website** | Responsive resume site with projects, skills, education and downloadable PDF resume | [Repo](https://github.com/harishtiwari2005-sudo/Harishtiwari) &middot; [Live Site](https://harishtiwari2005-sudo.github.io/Harishtiwari/) |
+| **IBM Cloud Learning Journal** | Day-by-day IBM Cloud internship notes: Watson STT/TTS REST APIs and Cloudant database (`harish_2004`) | [Repo](https://github.com/harishtiwari2005-sudo/harish-cloud-computing) |
+| **Sales Performance Dashboard (2025)** | Power BI dashboard with DAX measures, star-schema model, slicers and drill-through | Detailed in resume website |
+| **Employee Attrition Analysis (2025)** | SQL + Python (Pandas/NumPy/Matplotlib) HR data analysis | Detailed in resume website |
+| **Retail Inventory Report Automation (2024)** | VBA macro automation for import, deduplication and low-stock flags | Detailed in resume website |
+
+---
+
+## 🎓 Education
+
+- **B.Tech in Computer Science and Engineering** (2022–2026)  
+  Madhu Vachaspati Institute of Engineering and Technology, Kaushambi &middot; CGPA: 7/10
+- **Senior Secondary (Class XII)** (2021–2022) &middot; Ballia, Uttar Pradesh &middot; 71%
+- **Secondary (Class X)** (2019–2020) &middot; Ballia, Uttar Pradesh &middot; 65%
+
+---
+
+## 📫 Let's Connect
+
+- **Email:** [harishtiwari2005@gmail.com](mailto:harishtiwari2005@gmail.com)
+- **GitHub:** [@harishtiwari2005-sudo](https://github.com/harishtiwari2005-sudo)
+- **Resume:** [View / Download](https://harishtiwari2005-sudo.github.io/Harishtiwari/resume.pdf)
+
+---
+
+<div align="center">
+
+⭐ Feel free to star a repo if you find it useful!  
+&copy; 2026 Harish Tiwari &middot; Built with GitHub Pages
+
+</div>
