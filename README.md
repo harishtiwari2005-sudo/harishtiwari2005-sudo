@@ -55,8 +55,8 @@ I'm a final-year **B.Tech Computer Science and Engineering** student from Prayag
 
 - **B.Tech in Computer Science and Engineering** (2022–2026)  
   Madhu Vachaspati Institute of Engineering and Technology, Kaushambi &middot; CGPA: 7/10
-- **Senior Secondary (Class XII)** (2021–2022) &middot; Ballia, Uttar Pradesh &middot; 71%
-- **Secondary (Class X)** (2019–2020) &middot; Ballia, Uttar Pradesh &middot; 65%
+- **Senior Secondary (Class XII)** (2021–2022) &middot; Ballia, Uttar Pradesh &middot; 65%
+- **Secondary (Class X)** (2019–2020) &middot; Ballia, Uttar Pradesh &middot; 71%
 
 ---
 
