@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 # 👋 Hi, I'm Harish Tiwari
 
@@ -9,7 +9,7 @@
 ![Excel](https://img.shields.io/badge/Advanced%20Excel-DAX%20%7C%20Power%20Query%20%7C%20VBA-217346?style=flat-square)
 ![Git & GitHub](https://img.shields.io/badge/Git%20%26%20GitHub-181717?style=flat-square)
 
-[My Resume Website](https://harishtiwari2005-sudo.github.io/Harishtiwari/) &middot; [Work-Flow Station (Live App)](https://harishtiwari2005-sudo.github.io/work-flow-station/) &middot; [Email Me](mailto:harishtiwari2005@gmail.com)
+[My Resume Website](https://harishtiwari2005-sudo.github.io/Harishtiwari/) &middot; [Work-Flow Station (Live App)](https://harishtiwari2005-sudo.github.io/work-flow-station/) &middot; [Employee Attrition (Live)](https://harishtiwari2005-sudo.github.io/Employee-Attrition-Analysis/) &middot; [Email Me](mailto:harishtiwari2005@gmail.com)
 
 </div>
 
@@ -46,7 +46,7 @@ I'm a final-year **B.Tech Computer Science and Engineering** student from Prayag
 | **Work-Flow Station** | Interactive IBM Cloud internship web app: learning journal, Cloudant document explorer, Watson Voice Lab & built-in self-checks | [Repo](https://github.com/harishtiwari2005-sudo/work-flow-station) &middot; [Live Demo](https://harishtiwari2005-sudo.github.io/work-flow-station/) |
 | **Personal Resume Website** | Responsive resume site with projects, skills, education and downloadable PDF resume | [Repo](https://github.com/harishtiwari2005-sudo/Harishtiwari) &middot; [Live Site](https://harishtiwari2005-sudo.github.io/Harishtiwari/) |
 | **IBM Cloud Learning Journal** | Day-by-day IBM Cloud internship notes: Watson STT/TTS REST APIs and Cloudant database (`harish_2004`) | [Repo](https://github.com/harishtiwari2005-sudo/harish-cloud-computing) |
-| **Employee Attrition Analysis (2025)** | SQL + Python (Pandas/NumPy/Matplotlib) HR data analysis | Detailed in resume website |
+| **Employee Attrition Analysis (2025)** | SQL (joins, grouping, window functions), Python (Pandas/NumPy/Matplotlib), Excel pivot tables & conditional formatting; identifies tenure, department, salary band, overtime and promotion risk factors | [Repo](https://github.com/harishtiwari2005-sudo/Employee-Attrition-Analysis) &middot; [Live Demo](https://harishtiwari2005-sudo.github.io/Employee-Attrition-Analysis/) |
 | **Retail Inventory Report Automation (2024)** | VBA macro automation for import, deduplication and low-stock flags | Detailed in resume website |
 
 ---
