@@ -8,6 +8,7 @@
 ![Data Analytics](https://img.shields.io/badge/Data%20Analytics-Power%20BI%20%7C%20SQL%20%7C%20Python-00a88f?style=flat-square)
 ![Excel](https://img.shields.io/badge/Advanced%20Excel-DAX%20%7C%20Power%20Query%20%7C%20VBA-217346?style=flat-square)
 ![Git & GitHub](https://img.shields.io/badge/Git%20%26%20GitHub-181717?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-Docker%20Hub%20%26%20Minikube-2496ed?style=flat-square)
 
 [My Resume Website](https://harishtiwari2005-sudo.github.io/Harishtiwari/) &middot; [Work-Flow Station (Live App)](https://harishtiwari2005-sudo.github.io/work-flow-station/) &middot; [Employee Attrition (Live)](https://harishtiwari2005-sudo.github.io/Employee-Attrition-Analysis/) &middot; [Email Me](mailto:harishtiwari2005@gmail.com)
 
@@ -21,7 +22,7 @@ I'm a final-year **B.Tech Computer Science and Engineering** student from Prayag
 
 - Turning raw datasets into clean, queryable models and interactive dashboards
 - Automating repetitive reporting workflows with Advanced Excel and VBA
-- Exploring IBM Cloud services: **Watson Speech to Text**, **Watson Text to Speech**, and **Cloudant NoSQL**
+- Exploring IBM Cloud services: **Watson Speech to Text**, **Watson Text to Speech**, and **Cloudant NoSQL**, plus **Docker**, **Docker Hub**, **Minikube (Kubernetes)** and **IBM Cloud Container Registry**
 - Currently seeking an entry-level **Data Analyst** role
 
 ---
@@ -33,7 +34,7 @@ I'm a final-year **B.Tech Computer Science and Engineering** student from Prayag
 | **Analytics & BI** | Advanced Excel, Power BI, DAX, Power Query, Pivot Tables |
 | **Databases** | SQL, MySQL, IBM Cloudant (NoSQL) |
 | **Programming** | Python (Pandas, NumPy, Matplotlib), VBA |
-| **Cloud** | IBM Cloud, Watson AI (Speech to Text / Text to Speech), Cloudant |
+| **Cloud & DevOps** | IBM Cloud, Watson AI (Speech to Text / Text to Speech), Cloudant, Docker, Docker Hub, Minikube (Kubernetes), IBM Cloud Container Registry |
 | **Tools** | Git, GitHub, GitHub Pages, REST APIs, cURL |
 
 ---
@@ -43,9 +44,9 @@ I'm a final-year **B.Tech Computer Science and Engineering** student from Prayag
 | Project | Description | Link |
 |---|---|---|
 | **Sales Performance Dashboard (2025)** | Power BI dashboard with DAX measures, Power Query cleaning, star-schema model, slicers, Top-N ranking and drill-through | [Repo](https://github.com/harishtiwari2005-sudo/Sales-Performance-Dashboard-) &middot; [Live Demo](https://harishtiwari2005-sudo.github.io/Sales-Performance-Dashboard-/) |
-| **Work-Flow Station** | Interactive IBM Cloud internship web app: learning journal, Cloudant document explorer, Watson Voice Lab & built-in self-checks | [Repo](https://github.com/harishtiwari2005-sudo/work-flow-station) &middot; [Live Demo](https://harishtiwari2005-sudo.github.io/work-flow-station/) |
+| **Work-Flow Station** | Interactive IBM Cloud internship web app: 6-day learning journal (Day 1 Watson, Day 2 Cloudant, Day 3 Docker, Day 4 Docker Hub, Day 5 Minikube, Day 6 Namespace & IBM Container Registry) with screenshots, Cloudant explorer, Voice Lab & 10 self-checks | [Repo](https://github.com/harishtiwari2005-sudo/work-flow-station) &middot; [Live Demo](https://harishtiwari2005-sudo.github.io/work-flow-station/) |
 | **Personal Resume Website** | Responsive resume site with projects, skills, education and downloadable PDF resume | [Repo](https://github.com/harishtiwari2005-sudo/Harishtiwari) &middot; [Live Site](https://harishtiwari2005-sudo.github.io/Harishtiwari/) |
-| **IBM Cloud Learning Journal** | Day-by-day IBM Cloud internship notes: Watson STT/TTS, Cloudant NoSQL, plus Node.js + Docker build and push to Docker Hub & IBM Cloud Container Registry (commands, errors & screenshots) | [Repo](https://github.com/harishtiwari2005-sudo/harish-cloud-computing) |
+| **IBM Cloud Learning Journal** | 6-day internship notes — one task per day: Day 1 Watson STT/TTS, Day 2 Cloudant, Day 3 Docker, Day 4 Docker Hub, Day 5 Minikube Kubernetes, Day 6 Namespace (`harishtiwari1`) & IBM Container Registry (commands, errors & 10 verified screenshots) | [Repo](https://github.com/harishtiwari2005-sudo/harish-cloud-computing) |
 | **Employee Attrition Analysis (2025)** | SQL (joins, grouping, window functions), Python (Pandas/NumPy/Matplotlib), Excel pivot tables & conditional formatting; identifies tenure, department, salary band, overtime and promotion risk factors | [Repo](https://github.com/harishtiwari2005-sudo/Employee-Attrition-Analysis) &middot; [Live Demo](https://harishtiwari2005-sudo.github.io/Employee-Attrition-Analysis/) |
 | **Retail Inventory Report Automation (2024)** | VBA macro automation for import, deduplication and low-stock flags | Detailed in resume website |
 
